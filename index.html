@@ -4,27 +4,49 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Festival Hip Hop Source – Vitry-sur-Seine</title>
-<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-<script>tailwind.config={theme:{extend:{colors:{gold:'#EAB308',ink:'#121212',card:'#1c1c1f'},fontFamily:{street:['Bungee','Impact','sans-serif']}}}}</script>
+<script>tailwind.config={theme:{extend:{colors:{brand:'#FC1C22',red2:'#D3121A',ink:'#070405',card:'#150506'},fontFamily:{street:['"Russo One"','Impact','sans-serif']}}}}</script>
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:5rem}
-body{background:#121212;color:#f4f4f5;font-family:Inter,system-ui,sans-serif}
-.hero{background:radial-gradient(circle at 20% 20%,rgba(147,51,234,.35),transparent 45%),radial-gradient(circle at 80% 70%,rgba(249,115,22,.3),transparent 45%),#121212}
-.live{background:linear-gradient(135deg,#7c3aed,#f97316)}.dj{background:linear-gradient(135deg,#0ea5e9,#7c3aed)}.gr{background:linear-gradient(135deg,#f97316,#EAB308)}
-.on{background:#EAB308!important;color:#121212!important}
+body{background:#070405;color:#f4f4f5;font-family:Inter,system-ui,sans-serif}
+/* fond rouge fissuré, repris du visuel du festival */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1000 1000%22 preserveAspectRatio=%22xMidYMid slice%22%3E%3Cpath id=%22c%22 d=%22M930 605 L915 704 L905 816M168 868 L219 829 L265 806M265 806 L308 850 L350 899M887 821 L846 810 L820 799M820 799 L751 853 L699 908M930 605 L899 582 L883 574M905 816 L895 824 L887 821M883 574 L803 613 L735 662M735 662 L780 739 L820 799M168 868 L149 809 L126 754M176 132 L191 130 L190 144M176 132 L123 270 L57 417M190 144 L206 238 L236 345M236 345 L143 387 L57 417M57 417 L3 470 L-40 520M716 654 L728 656 L735 662M716 654 L690 650 L663 662M699 908 L631 871 L578 844M663 662 L644 692 L619 725M578 844 L595 786 L619 725M663 662 L577 605 L494 555M449 587 L477 574 L494 555M449 587 L468 656 L497 723M619 725 L559 731 L497 723M551 432 L641 418 L721 412M551 432 L631 470 L694 522M721 412 L706 472 L694 522M716 654 L709 619 L716 584M551 432 L542 435 L549 432M546 435 L553 435 L549 432M546 435 L528 488 L495 548M495 548 L498 553 L494 555M716 584 L706 552 L694 522M680 276 L717 345 L741 398M680 276 L666 286 L652 290M549 432 L544 409 L554 378M721 412 L734 414 L741 398M652 290 L609 330 L554 378M247 360 L239 356 L236 345M247 360 L198 410 L167 462M-40 520 L-14 521 L24 536M167 462 L88 504 L24 536M265 806 L280 759 L309 721M309 721 L305 703 L305 671M126 754 L140 694 L169 635M305 671 L238 660 L169 635M24 536 L66 561 L96 573M169 635 L128 603 L96 573M578 844 L554 859 L535 861M497 723 L499 729 L485 748M485 748 L504 800 L535 861M520 873 L522 867 L535 861M794 468 L791 432 L786 405M794 468 L830 513 L884 562M786 405 L870 362 L959 317M884 562 L953 447 L1005 325M1005 325 L983 323 L959 317M741 398 L767 393 L786 405M716 584 L762 531 L794 468M883 574 L891 573 L884 562M680 276 L698 231 L719 188M719 188 L788 221 L872 249M872 249 L908 275 L959 317M877 70 L869 154 L872 249M444 207 L452 195 L466 199M444 207 L432 200 L438 206M434 203 L431 127 L442 57M434 203 L428 211 L438 206M466 199 L573 134 L675 82M652 290 L555 241 L466 199M554 378 L496 286 L444 207M374 363 L412 293 L438 206M374 363 L459 399 L546 435M190 144 L305 166 L434 203M719 188 L694 131 L675 82M305 671 L335 637 L352 615M352 615 L340 615 L344 599M96 573 L166 536 L234 512M344 599 L290 547 L234 512M167 462 L204 479 L239 478M239 478 L243 499 L234 512M454 747 L409 752 L373 762M454 747 L452 753 L462 749M462 749 L450 801 L437 842M373 762 L401 797 L434 842M434 842 L441 851 L437 842M309 721 L347 747 L373 762M424 596 L394 609 L352 615M424 596 L434 672 L454 747M449 587 L434 583 L424 596M485 748 L465 744 L462 749M520 873 L474 861 L437 842M350 899 L400 869 L434 842M262 452 L303 497 L328 525M262 452 L274 412 L270 377M328 525 L336 462 L354 410M270 377 L303 376 L346 385M346 385 L352 404 L354 410M344 599 L342 561 L328 525M239 478 L253 470 L262 452M247 360 L251 371 L270 377M495 548 L432 484 L354 410M374 363 L364 373 L346 385%22 fill=%22none%22 stroke=%22%23000%22 stroke-opacity=%22.75%22 stroke-width=%222.4%22 stroke-linejoin=%22round%22/%3E%3Cuse href=%22%23c%22 stroke=%22%23ff3b3b%22 stroke-opacity=%22.12%22 stroke-width=%221%22 transform=%22translate%282 2%29%22/%3E%3C/svg%3E") center/cover no-repeat,
+  radial-gradient(ellipse at 50% 30%,rgba(140,10,14,.55) 0%,rgba(60,6,9,.55) 45%,rgba(7,4,5,.95) 100%),#070405}
+.hero{background:
+  linear-gradient(105deg,transparent 12%,rgba(255,70,70,.13) 17%,transparent 24%),
+  linear-gradient(255deg,transparent 12%,rgba(255,70,70,.13) 17%,transparent 24%),
+  linear-gradient(95deg,transparent 40%,rgba(255,70,70,.07) 46%,transparent 52%),
+  radial-gradient(ellipse at 50% 50%,rgba(150,10,16,.75) 0%,rgba(60,6,9,.35) 55%,transparent 80%)}
+/* vignettes vidéo : dégradés rouges / noir */
+.live{background:linear-gradient(160deg,#fc1c22,#8c0a0e 60%,#070405)}
+.dj{background:linear-gradient(160deg,#3a3a3a,#8c0a0e 55%,#070405)}
+.gr{background:linear-gradient(160deg,#fc1c22,#f97316)}
+.on{background:#D3121A!important;color:#fff!important;border-color:#fff!important}
 .view{display:none}.view.show{display:block}
+.bg-card{border:1px solid rgba(252,28,34,.22)}
+.font-street{letter-spacing:.02em}
+h1.font-street,h2.font-street{text-shadow:.07em .09em 0 #000}
+/* lettrage du logo : rouge dégradé vers noir, contour blanc, ombre noire */
+.hero-title{display:flex;flex-direction:column;align-items:center;gap:.35em;font-size:clamp(1.55rem,8.4vw,5.2rem);line-height:1}
+.pill{background:#fff;color:#E31B23;font-size:.36em;padding:.12em .55em;border-radius:.35em;transform:rotate(-3deg);box-shadow:.14em .18em 0 #000;letter-spacing:.05em}
+.stroke{position:relative;display:inline-block;white-space:nowrap;letter-spacing:.04em;color:#fff;-webkit-text-stroke:.2em #fff;paint-order:stroke fill;filter:drop-shadow(.06em .09em 0 #000)}
+.stroke::after{content:attr(data-t);position:absolute;left:0;top:0;-webkit-text-stroke:0;color:transparent;
+  background:linear-gradient(180deg,#ff2a2a 0%,#fc1c22 45%,#a80d12 68%,#0a0a0a 100%);-webkit-background-clip:text;background-clip:text}
+.logo-sm{color:#fc1c22;letter-spacing:.03em;text-shadow:1px 1px 0 #fff,-1px -1px 0 #fff,1px -1px 0 #fff,-1px 1px 0 #fff,2px 3px 0 #000}
+.btn-main{background:#D3121A;color:#fff;border:2px solid #fff;box-shadow:3px 3px 0 #000}
 </style>
 </head>
 <body>
-<header class="fixed top-0 inset-x-0 z-50 bg-ink/90 backdrop-blur border-b border-white/10" style="padding-top:env(safe-area-inset-top,0px)">
+<header class="fixed top-0 inset-x-0 z-50 bg-ink/90 backdrop-blur border-b border-brand/30" style="padding-top:env(safe-area-inset-top,0px)">
   <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-    <a href="#accueil" class="font-street text-gold text-xl">HIP HOP SOURCE</a>
+    <a href="#accueil" class="font-street logo-sm text-xl">HIP HOP SOURCE</a>
     <nav class="hidden md:flex gap-6 text-sm font-semibold" id="nav">
       <a href="#accueil" data-v="accueil">Accueil</a><a href="#programme" data-v="programme">Programme</a><a href="#videos" data-v="videos">Vidéos Live</a><a href="#histoire" data-v="histoire">Histoire</a><a href="#contact" data-v="contact">Contact</a>
     </nav>
-    <a href="#programme" class="hidden md:inline-block bg-gold text-ink font-extrabold text-sm px-4 py-2 rounded-full">Entrée Libre</a>
+    <a href="#programme" class="hidden md:inline-block btn-main font-extrabold text-sm px-4 py-2 rounded-full">Entrée Libre</a>
     <button id="burger" class="md:hidden text-2xl" aria-label="Menu">☰</button>
   </div>
   <div id="mm" class="hidden md:hidden border-t border-white/10 px-4 py-3 space-y-3 text-sm font-semibold">
@@ -37,37 +59,37 @@ body{background:#121212;color:#f4f4f5;font-family:Inter,system-ui,sans-serif}
 <!-- ACCUEIL -->
 <section id="v-accueil" class="view">
   <div class="hero py-20 sm:py-28 text-center px-4">
-    <h1 class="font-street text-[1.7rem] sm:text-5xl md:text-6xl lg:text-7xl leading-tight"><span class="block">FESTIVAL</span><span class="block whitespace-nowrap"><span class="text-gold">HIP HOP</span> SOURCE</span></h1>
+    <h1 class="hero-title font-street"><span class="pill">FESTIVAL</span><span class="stroke" data-t="HIP HOP SOURCE">HIP HOP SOURCE</span></h1>
     <p class="mt-6 text-lg sm:text-2xl text-zinc-300 max-w-2xl mx-auto">20 Ans de Festival · Hip-Hop à Vitry-sur-Seine</p>
-    <p class="mt-4 text-gold font-street text-lg sm:text-2xl">RDV des puristes</p>
+    <p class="mt-4 text-brand font-street text-lg sm:text-2xl">RDV des puristes</p>
     <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-      <a href="#programme" class="bg-gold text-ink font-extrabold px-8 py-3 rounded-full">Découvrir le Programme</a>
-      <a href="#videos" class="border-2 border-gold text-gold font-extrabold px-8 py-3 rounded-full">Regarder les Concerts Live</a>
+      <a href="#programme" class="btn-main font-extrabold px-8 py-3 rounded-full">Découvrir le Programme</a>
+      <a href="#videos" class="border-2 border-white text-white font-extrabold hover:bg-red2 px-8 py-3 rounded-full">Regarder les Concerts Live</a>
     </div>
   </div>
   <div class="max-w-5xl mx-auto px-4 py-16">
-    <h2 class="font-street text-2xl sm:text-4xl text-gold mb-6">Le festival</h2>
+    <h2 class="font-street text-2xl sm:text-4xl text-brand mb-6">Le festival</h2>
     <div class="grid md:grid-cols-5 gap-8 items-start">
       <div class="md:col-span-3 space-y-4 text-zinc-300 text-base sm:text-lg leading-relaxed">
         <p>Le <strong class="text-white">Festival Hip Hop Source</strong> célèbre à Vitry-sur-Seine une culture hip-hop authentique, engagée et fédératrice. Depuis 20 ans, il réunit sur scène les pionniers, les figures emblématiques et les nouvelles générations d’artistes.</p>
         <p>Pour cette édition, le <strong class="text-white">SUB</strong> accueille deux soirées, les <strong class="text-white">16 et 17 octobre 2026</strong> : un vendredi « Spécial Féminin », puis un samedi « Féminin+Masculin », avec concerts rap, DJ sets et expositions, en <strong class="text-white">entrée libre</strong>.</p>
         <p>Il prolonge l’histoire du hip-hop à Vitry, portée par les associations, les services jeunesse et les collectifs de la ville.</p>
-        <a href="#histoire" class="inline-block mt-2 text-gold font-bold underline">Lire l’histoire du festival →</a>
+        <a href="#histoire" class="inline-block mt-2 text-brand font-bold underline">Lire l’histoire du festival →</a>
       </div>
       <div class="md:col-span-2 grid grid-cols-3 md:grid-cols-1 gap-3 text-center md:text-left">
-        <div class="bg-card rounded-xl p-4"><p class="font-street text-3xl text-gold">20</p><p class="text-xs sm:text-sm text-zinc-400">ans de festival</p></div>
-        <div class="bg-card rounded-xl p-4"><p class="font-street text-3xl text-gold">2</p><p class="text-xs sm:text-sm text-zinc-400">soirées au SUB</p></div>
-        <div class="bg-card rounded-xl p-4"><p class="font-street text-3xl text-gold">0 €</p><p class="text-xs sm:text-sm text-zinc-400">entrée libre</p></div>
+        <div class="bg-card rounded-xl p-4"><p class="font-street text-3xl text-brand">20</p><p class="text-xs sm:text-sm text-zinc-400">ans de festival</p></div>
+        <div class="bg-card rounded-xl p-4"><p class="font-street text-3xl text-brand">2</p><p class="text-xs sm:text-sm text-zinc-400">soirées au SUB</p></div>
+        <div class="bg-card rounded-xl p-4"><p class="font-street text-3xl text-brand">0 €</p><p class="text-xs sm:text-sm text-zinc-400">entrée libre</p></div>
       </div>
     </div>
     <div class="grid sm:grid-cols-3 gap-4 mt-10">
-      <div class="rounded-xl p-6 bg-gradient-to-br from-purple-700/60 to-transparent"><h3 class="font-extrabold text-lg">La transmission</h3><p class="text-sm text-zinc-300 mt-2">Créer des ponts entre les pionniers, les figures emblématiques et les nouvelles générations d’artistes.</p></div>
-      <div class="rounded-xl p-6 bg-gradient-to-br from-orange-600/60 to-transparent"><h3 class="font-extrabold text-lg">La place des femmes</h3><p class="text-sm text-zinc-300 mt-2">Valoriser, visibiliser et soutenir le rôle majeur des artistes féminines au cœur du mouvement hip-hop.</p></div>
-      <div class="rounded-xl p-6 bg-gradient-to-br from-yellow-500/50 to-transparent"><h3 class="font-extrabold text-lg">L’avenir de la jeunesse</h3><p class="text-sm text-zinc-300 mt-2">Offrir un espace d’expression, de découverte et d’émancipation à la relève et aux jeunes talents.</p></div>
+      <div class="rounded-xl p-6 bg-gradient-to-br from-red-900/80 to-transparent"><h3 class="font-extrabold text-lg">La transmission</h3><p class="text-sm text-zinc-300 mt-2">Créer des ponts entre les pionniers, les figures emblématiques et les nouvelles générations d’artistes.</p></div>
+      <div class="rounded-xl p-6 bg-gradient-to-br from-red-700/55 to-transparent"><h3 class="font-extrabold text-lg">La place des femmes</h3><p class="text-sm text-zinc-300 mt-2">Valoriser, visibiliser et soutenir le rôle majeur des artistes féminines au cœur du mouvement hip-hop.</p></div>
+      <div class="rounded-xl p-6 bg-gradient-to-br from-white/15 to-transparent"><h3 class="font-extrabold text-lg">L’avenir de la jeunesse</h3><p class="text-sm text-zinc-300 mt-2">Offrir un espace d’expression, de découverte et d’émancipation à la relève et aux jeunes talents.</p></div>
     </div>
   </div>
   <div class="max-w-6xl mx-auto px-4 py-14">
-    <div class="flex items-end justify-between mb-6"><h2 class="font-street text-2xl sm:text-3xl text-gold">Dernières vidéos</h2><a href="#videos" class="text-sm font-bold underline">Toutes les vidéos →</a></div>
+    <div class="flex items-end justify-between mb-6"><h2 class="font-street text-2xl sm:text-3xl text-brand">Dernières vidéos</h2><a href="#videos" class="text-sm font-bold underline">Toutes les vidéos →</a></div>
     <div id="latest" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
   </div>
 </section>
@@ -75,17 +97,17 @@ body{background:#121212;color:#f4f4f5;font-family:Inter,system-ui,sans-serif}
 <!-- VIDEOS -->
 <section id="v-videos" class="view">
   <div class="max-w-6xl mx-auto px-4 py-12">
-    <h1 class="font-street text-3xl sm:text-5xl text-gold mb-2">Vidéos Live</h1>
-    <p class="text-zinc-400 mb-8"><span id="count"></span> vidéos de la captation du festival. <a href="https://www.youtube.com/@HipHopSource2000" target="_blank" rel="noopener" class="text-gold font-bold underline">Toute la chaîne YouTube ↗</a></p>
+    <h1 class="font-street text-3xl sm:text-5xl text-brand mb-2">Vidéos Live</h1>
+    <p class="text-zinc-400 mb-8"><span id="count"></span> vidéos de la captation du festival. <a href="https://www.youtube.com/@HipHopSource2000" target="_blank" rel="noopener" class="text-brand font-bold underline">Toute la chaîne YouTube ↗</a></p>
     <div id="playerBox" class="hidden rounded-2xl overflow-hidden border border-white/10 bg-black">
       <div id="player" class="aspect-video"></div>
     </div>
-    <p class="mt-3 text-sm"><a id="yt" href="#videos" target="_blank" rel="noopener" class="hidden text-gold font-bold underline">Ouvrir sur YouTube ↗</a></p>
+    <p class="mt-3 text-sm"><a id="yt" href="#videos" target="_blank" rel="noopener" class="hidden text-brand font-bold underline">Ouvrir sur YouTube ↗</a></p>
     <div class="mt-6 space-y-3">
       <div class="flex flex-wrap gap-2" id="years"></div>
       <div class="flex flex-col sm:flex-row gap-3">
-        <select id="artist" aria-label="Filtrer par artiste" class="bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-gold sm:w-72"><option value="">Tous les artistes</option></select>
-        <input id="q" placeholder="Rechercher un artiste, un titre…" class="flex-1 bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-gold">
+        <select id="artist" aria-label="Filtrer par artiste" class="bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-brand sm:w-72"><option value="">Tous les artistes</option></select>
+        <input id="q" placeholder="Rechercher un artiste, un titre…" class="flex-1 bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-brand">
       </div>
       <div class="flex flex-wrap gap-2" id="types"></div>
     </div>
@@ -97,22 +119,22 @@ body{background:#121212;color:#f4f4f5;font-family:Inter,system-ui,sans-serif}
 <!-- PROGRAMME -->
 <section id="v-programme" class="view">
   <div class="max-w-4xl mx-auto px-4 py-12">
-    <h1 class="font-street text-3xl sm:text-5xl text-gold mb-3">Programme</h1>
+    <h1 class="font-street text-3xl sm:text-5xl text-brand mb-3">Programme</h1>
     <p class="text-zinc-300 mb-6">Édition 2026 · 16 &amp; 17 octobre 2026 · SUB, Vitry-sur-Seine</p>
-    <div class="bg-card rounded-xl p-5 mb-8 border border-gold/40"><p class="text-gold font-bold text-xs tracking-widest">MARRAINE &amp; PARRAINS</p><p class="font-street text-lg mt-1">SISTA DAISY · DADDY LORD C · KARLITO · EJM</p></div>
+    <div class="bg-card rounded-xl p-5 mb-8 border border-brand/40"><p class="text-brand font-bold text-xs tracking-widest">MARRAINE &amp; PARRAINS</p><p class="font-street text-lg mt-1">SISTA DAISY · DADDY LORD C · KARLITO · EJM</p></div>
     <div class="flex gap-3 mb-8">
       <button data-d="ven" class="day on bg-white/10 flex-1 py-3 rounded-xl font-extrabold">VENDREDI 16 OCT.<span class="block text-xs font-semibold">dès 20h · Spécial Féminin</span></button>
       <button data-d="sam" class="day bg-white/10 flex-1 py-3 rounded-xl font-extrabold">SAMEDI 17 OCT.<span class="block text-xs font-semibold">dès 18h · Féminin+Masculin</span></button>
     </div>
     <div id="ven" class="space-y-4">
-      <div class="bg-card rounded-xl p-5 border-l-4 border-purple-500"><h3 class="font-extrabold">🎧 DJ sets</h3><p class="text-zinc-400 text-sm mt-1">DJ LALA S · DJ MISS AC · DJ KENZA</p></div>
-      <div class="bg-card rounded-xl p-5 border-l-4 border-orange-500"><h3 class="font-extrabold">🖼️ Expositions</h3><p class="text-zinc-400 text-sm mt-1">ALL MAKER TIME · GAEL TRINH VAN &amp; AIND-CLOTHING</p></div>
-      <div class="bg-card rounded-xl p-5 border-l-4 border-gold"><h3 class="font-extrabold">🎤 Sur scène</h3><p class="text-zinc-400 text-sm mt-1">FRENCH BABII · MEUDA LA MADRE · YASEY</p></div>
+      <div class="bg-card rounded-xl p-5 border-l-4 border-white/70"><h3 class="font-extrabold">🎧 DJ sets</h3><p class="text-zinc-400 text-sm mt-1">DJ LALA S · DJ MISS AC · DJ KENZA</p></div>
+      <div class="bg-card rounded-xl p-5 border-l-4 border-red-700"><h3 class="font-extrabold">🖼️ Expositions</h3><p class="text-zinc-400 text-sm mt-1">ALL MAKER TIME · GAEL TRINH VAN &amp; AIND-CLOTHING</p></div>
+      <div class="bg-card rounded-xl p-5 border-l-4 border-brand"><h3 class="font-extrabold">🎤 Sur scène</h3><p class="text-zinc-400 text-sm mt-1">FRENCH BABII · MEUDA LA MADRE · YASEY</p></div>
     </div>
     <div id="sam" class="space-y-4 hidden">
-      <div class="bg-card rounded-xl p-5 border-l-4 border-orange-500"><h3 class="font-extrabold">🎧 DJ sets</h3><p class="text-zinc-400 text-sm mt-1">DJ SOUL INTELLECT (DJ résident) · DJEX</p></div>
-      <div class="bg-card rounded-xl p-5 border-l-4 border-gold"><h3 class="font-extrabold">🎤 Sur scène</h3><p class="text-zinc-400 text-sm mt-1">RONI · SWEAZ · KOLONEL 94 · NA2SUB · JAEYEZ · FONKY MYOSSA &amp; LA LETTRE G · MAURITIAN ALL STARS · ZERO K · LAGUERTA · SLM93 · T.KILLA · SIX · THE DARKSIDE · KANGAYE · 2SPEE GONZALES · BABASS EXCOBAR · SPECTA · EJM · DADDY LORD C · RICARDO… et d’autres</p></div>
-      <div class="bg-card rounded-xl p-5 border-l-4 border-purple-500"><h3 class="font-extrabold">🖼️ Exposition</h3><p class="text-zinc-400 text-sm mt-1">AIND-CLOTHING</p></div>
+      <div class="bg-card rounded-xl p-5 border-l-4 border-red-700"><h3 class="font-extrabold">🎧 DJ sets</h3><p class="text-zinc-400 text-sm mt-1">DJ SOUL INTELLECT (DJ résident) · DJEX</p></div>
+      <div class="bg-card rounded-xl p-5 border-l-4 border-brand"><h3 class="font-extrabold">🎤 Sur scène</h3><p class="text-zinc-400 text-sm mt-1">RONI · SWEAZ · KOLONEL 94 · NA2SUB · JAEYEZ · FONKY MYOSSA &amp; LA LETTRE G · MAURITIAN ALL STARS · ZERO K · LAGUERTA · SLM93 · T.KILLA · SIX · THE DARKSIDE · KANGAYE · 2SPEE GONZALES · BABASS EXCOBAR · SPECTA · EJM · DADDY LORD C · RICARDO… et d’autres</p></div>
+      <div class="bg-card rounded-xl p-5 border-l-4 border-white/70"><h3 class="font-extrabold">🖼️ Exposition</h3><p class="text-zinc-400 text-sm mt-1">AIND-CLOTHING</p></div>
     </div>
   </div>
 </section>
@@ -120,24 +142,24 @@ body{background:#121212;color:#f4f4f5;font-family:Inter,system-ui,sans-serif}
 <!-- HISTOIRE -->
 <section id="v-histoire" class="view">
   <div class="max-w-4xl mx-auto px-4 py-12">
-    <h1 class="font-street text-3xl sm:text-5xl text-gold mb-10">L’histoire du hip-hop à Vitry</h1>
-    <ol class="border-l-2 border-gold/50 ml-3 space-y-8">
-      <li class="pl-6"><span class="font-street text-gold">1973</span><p class="text-zinc-300">Naissance du hip-hop dans le Bronx, New York.</p></li>
-      <li class="pl-6"><span class="font-street text-gold">Années 2000</span><p class="text-zinc-300">À Vitry, l’association Premier Élan et le service jeunesse lancent les tournois de basket V-1 et des concerts-compilations.</p></li>
-      <li class="pl-6"><span class="font-street text-gold">Aujourd’hui</span><p class="text-zinc-300">20 ans de festival : une scène locale, des invités d’ailleurs, un public qui se renouvelle.</p></li>
-      <li class="pl-6"><span class="font-street text-gold">16 &amp; 17 octobre 2026</span><p class="text-zinc-300">L’édition 2026, « RDV des puristes », au SUB : un vendredi Spécial Féminin et un samedi Féminin+Masculin.</p></li>
+    <h1 class="font-street text-3xl sm:text-5xl text-brand mb-10">L’histoire du hip-hop à Vitry</h1>
+    <ol class="border-l-2 border-brand/50 ml-3 space-y-8">
+      <li class="pl-6"><span class="font-street text-brand">1973</span><p class="text-zinc-300">Naissance du hip-hop dans le Bronx, New York.</p></li>
+      <li class="pl-6"><span class="font-street text-brand">Années 2000</span><p class="text-zinc-300">À Vitry, l’association Premier Élan et le service jeunesse lancent les tournois de basket V-1 et des concerts-compilations.</p></li>
+      <li class="pl-6"><span class="font-street text-brand">Aujourd’hui</span><p class="text-zinc-300">20 ans de festival : une scène locale, des invités d’ailleurs, un public qui se renouvelle.</p></li>
+      <li class="pl-6"><span class="font-street text-brand">16 &amp; 17 octobre 2026</span><p class="text-zinc-300">L’édition 2026, « RDV des puristes », au SUB : un vendredi Spécial Féminin et un samedi Féminin+Masculin.</p></li>
     </ol>
-    <h2 class="font-street text-xl text-gold mt-12 mb-4">Les acteurs du festival</h2>
+    <h2 class="font-street text-xl text-brand mt-12 mb-4">Les acteurs du festival</h2>
     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-      <div class="bg-card rounded-xl p-5"><h3 class="font-extrabold text-gold">Maison du Hip-Hop Source</h3></div>
-      <div class="bg-card rounded-xl p-5"><h3 class="font-extrabold text-gold">Gentil mais pas content</h3><p class="text-sm text-zinc-400">Vitry</p></div>
-      <div class="bg-card rounded-xl p-5"><h3 class="font-extrabold text-gold">HH50</h3><p class="text-sm text-zinc-400">Montreuil</p></div>
-      <div class="bg-card rounded-xl p-5"><h3 class="font-extrabold text-gold">Premier Élan</h3><p class="text-sm text-zinc-400">Vitry</p></div>
-      <div class="bg-card rounded-xl p-5"><h3 class="font-extrabold text-gold">Women Like Hip Hop</h3><p class="text-sm text-zinc-400">Saint-Denis</p></div>
+      <div class="bg-card rounded-xl p-5"><h3 class="font-extrabold text-brand">Maison du Hip-Hop Source</h3></div>
+      <div class="bg-card rounded-xl p-5"><h3 class="font-extrabold text-brand">Gentil mais pas content</h3><p class="text-sm text-zinc-400">Vitry</p></div>
+      <div class="bg-card rounded-xl p-5"><h3 class="font-extrabold text-brand">HH50</h3><p class="text-sm text-zinc-400">Montreuil</p></div>
+      <div class="bg-card rounded-xl p-5"><h3 class="font-extrabold text-brand">Premier Élan</h3><p class="text-sm text-zinc-400">Vitry</p></div>
+      <div class="bg-card rounded-xl p-5"><h3 class="font-extrabold text-brand">Women Like Hip Hop</h3><p class="text-sm text-zinc-400">Saint-Denis</p></div>
     </div>
     <div class="grid sm:grid-cols-2 gap-4 mt-6">
-      <div class="rounded-xl p-6 bg-gradient-to-br from-purple-700/60 to-transparent"><h3 class="font-extrabold">Transmission intergénérationnelle</h3><p class="text-sm text-zinc-300 mt-2">Les pionniers passent le micro, les platines et les bombes aux plus jeunes.</p></div>
-      <div class="rounded-xl p-6 bg-gradient-to-br from-orange-600/60 to-transparent"><h3 class="font-extrabold">Place des femmes dans le mouvement</h3><p class="text-sm text-zinc-300 mt-2">Valoriser les artistes, DJ, graffeuses et danseuses qui font vivre la culture hip-hop.</p></div>
+      <div class="rounded-xl p-6 bg-gradient-to-br from-red-900/80 to-transparent"><h3 class="font-extrabold">Transmission intergénérationnelle</h3><p class="text-sm text-zinc-300 mt-2">Les pionniers passent le micro, les platines et les bombes aux plus jeunes.</p></div>
+      <div class="rounded-xl p-6 bg-gradient-to-br from-red-700/55 to-transparent"><h3 class="font-extrabold">Place des femmes dans le mouvement</h3><p class="text-sm text-zinc-300 mt-2">Valoriser les artistes, DJ, graffeuses et danseuses qui font vivre la culture hip-hop.</p></div>
     </div>
   </div>
 </section>
@@ -145,29 +167,29 @@ body{background:#121212;color:#f4f4f5;font-family:Inter,system-ui,sans-serif}
 <!-- CONTACT -->
 <section id="v-contact" class="view">
   <div class="max-w-5xl mx-auto px-4 py-12">
-    <p class="text-gold font-bold text-sm tracking-widest">PROFESSIONNELS &amp; COLLECTIVITÉS</p>
-    <h1 class="font-street text-3xl sm:text-5xl text-gold mt-2 mb-4">Accueillez le festival chez vous</h1>
+    <p class="text-brand font-bold text-sm tracking-widest">PROFESSIONNELS &amp; COLLECTIVITÉS</p>
+    <h1 class="font-street text-3xl sm:text-5xl text-brand mt-2 mb-4">Accueillez le festival chez vous</h1>
     <p class="text-zinc-300 text-lg max-w-3xl">Une ville, un festival, une salle, une institution culturelle, une structure jeunesse : le Festival Hip Hop Source peut venir à votre rencontre, en France comme à l’étranger. Parlons de votre projet.</p>
 
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
-      <div class="bg-card rounded-xl p-5 border-t-4 border-gold"><h3 class="font-extrabold">🎤 Concerts &amp; plateaux</h3><p class="text-sm text-zinc-400 mt-2">Artistes locaux et invités, scène ouverte, soirées rap.</p></div>
-      <div class="bg-card rounded-xl p-5 border-t-4 border-purple-500"><h3 class="font-extrabold">🎧 DJ sets &amp; platines</h3><p class="text-sm text-zinc-400 mt-2">Sessions scratch et mix, avec notre résident.</p></div>
-      <div class="bg-card rounded-xl p-5 border-t-4 border-orange-500"><h3 class="font-extrabold">🖼️ Expositions</h3><p class="text-sm text-zinc-400 mt-2">Créations et expositions autour de la culture hip-hop.</p></div>
-      <div class="bg-card rounded-xl p-5 border-t-4 border-gold"><h3 class="font-extrabold">🤝 Transmission</h3><p class="text-sm text-zinc-400 mt-2">Pionniers et nouvelles générations, place des femmes dans le mouvement.</p></div>
+      <div class="bg-card rounded-xl p-5 border-t-4 border-brand"><h3 class="font-extrabold">🎤 Concerts &amp; plateaux</h3><p class="text-sm text-zinc-400 mt-2">Artistes locaux et invités, scène ouverte, soirées rap.</p></div>
+      <div class="bg-card rounded-xl p-5 border-t-4 border-white/70"><h3 class="font-extrabold">🎧 DJ sets &amp; platines</h3><p class="text-sm text-zinc-400 mt-2">Sessions scratch et mix, avec notre résident.</p></div>
+      <div class="bg-card rounded-xl p-5 border-t-4 border-red-700"><h3 class="font-extrabold">🖼️ Expositions</h3><p class="text-sm text-zinc-400 mt-2">Créations et expositions autour de la culture hip-hop.</p></div>
+      <div class="bg-card rounded-xl p-5 border-t-4 border-brand"><h3 class="font-extrabold">🤝 Transmission</h3><p class="text-sm text-zinc-400 mt-2">Pionniers et nouvelles générations, place des femmes dans le mouvement.</p></div>
     </div>
 
     <div class="grid md:grid-cols-5 gap-10 mt-12">
       <div class="md:col-span-2 space-y-6">
         <div>
-          <h2 class="font-street text-xl text-gold mb-3">Comment ça se passe</h2>
+          <h2 class="font-street text-xl text-brand mb-3">Comment ça se passe</h2>
           <ol class="space-y-3 text-zinc-300 text-sm">
-            <li><span class="text-gold font-bold">1.</span> Vous nous décrivez votre projet, votre ville ou votre pays.</li>
-            <li><span class="text-gold font-bold">2.</span> Nous échangeons sur le format, les artistes et le calendrier.</li>
-            <li><span class="text-gold font-bold">3.</span> Nous construisons ensemble une proposition sur mesure.</li>
+            <li><span class="text-brand font-bold">1.</span> Vous nous décrivez votre projet, votre ville ou votre pays.</li>
+            <li><span class="text-brand font-bold">2.</span> Nous échangeons sur le format, les artistes et le calendrier.</li>
+            <li><span class="text-brand font-bold">3.</span> Nous construisons ensemble une proposition sur mesure.</li>
           </ol>
         </div>
         <div>
-          <h2 class="font-street text-xl text-gold mb-3">Nous suivre</h2>
+          <h2 class="font-street text-xl text-brand mb-3">Nous suivre</h2>
           <div class="flex flex-wrap gap-3 text-sm font-bold">
             <a href="https://www.youtube.com/@HipHopSource2000" target="_blank" rel="noopener" class="bg-white/10 px-4 py-2 rounded-full">YouTube</a>
             <a href="https://www.facebook.com/F.HHSource/" target="_blank" rel="noopener" class="bg-white/10 px-4 py-2 rounded-full">Facebook</a>
@@ -178,17 +200,17 @@ body{background:#121212;color:#f4f4f5;font-family:Inter,system-ui,sans-serif}
       </div>
 
       <div class="md:col-span-3 space-y-4">
-        <h2 class="font-street text-xl text-gold">Parlez-nous de votre projet</h2>
+        <h2 class="font-street text-xl text-brand">Parlez-nous de votre projet</h2>
         <div class="grid sm:grid-cols-2 gap-4">
-          <input id="f1" placeholder="Nom et prénom" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-gold">
-          <input id="f2" type="email" placeholder="Email professionnel" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-gold">
+          <input id="f1" placeholder="Nom et prénom" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-brand">
+          <input id="f2" type="email" placeholder="Email professionnel" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-brand">
         </div>
-        <input id="f3" placeholder="Structure (collectivité, festival, salle, association…)" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-gold">
+        <input id="f3" placeholder="Structure (collectivité, festival, salle, association…)" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-brand">
         <div class="grid sm:grid-cols-2 gap-4">
-          <input id="f5" placeholder="Ville / pays d’accueil" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-gold">
-          <input id="f7" placeholder="Période envisagée" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-gold">
+          <input id="f5" placeholder="Ville / pays d’accueil" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-brand">
+          <input id="f7" placeholder="Période envisagée" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-brand">
         </div>
-        <select id="f6" aria-label="Type de projet" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-gold">
+        <select id="f6" aria-label="Type de projet" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-brand">
           <option value="">Type de projet</option>
           <option>Festival complet (plateau, DJ, expo)</option>
           <option>Concerts / plateau d’artistes</option>
@@ -197,9 +219,9 @@ body{background:#121212;color:#f4f4f5;font-family:Inter,system-ui,sans-serif}
           <option>Échange, transmission, partenariat</option>
           <option>Autre</option>
         </select>
-        <textarea id="f4" rows="5" placeholder="Votre projet, le public attendu, la jauge, vos questions…" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-gold"></textarea>
-        <button id="send" class="w-full bg-gold text-ink font-extrabold py-3 rounded-lg">Envoyer ma demande</button>
-        <p id="msg" class="text-sm text-gold hidden"></p>
+        <textarea id="f4" rows="5" placeholder="Votre projet, le public attendu, la jauge, vos questions…" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-brand"></textarea>
+        <button id="send" class="w-full btn-main font-extrabold py-3 rounded-lg">Envoyer ma demande</button>
+        <p id="msg" class="text-sm text-brand hidden"></p>
       </div>
     </div>
   </div>
@@ -237,9 +259,9 @@ let fy='all',fa='',ft='all',qq='';
 function card(v){
   const b=document.createElement('button');
   b.className='text-left bg-card rounded-xl overflow-hidden hover:-translate-y-1 transition';
-  b.innerHTML='<div class="'+v.cat+' h-40 relative overflow-hidden flex items-center justify-center text-4xl">▶'+(v.id?'<img alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover" src="https://i.ytimg.com/vi/'+v.id+'/mqdefault.jpg" onerror="this.remove()"><span class="absolute inset-0 flex items-center justify-center text-4xl drop-shadow">▶</span>':'')+'</div><div class="p-4"><p class="font-bold text-sm"></p><p class="text-xs text-gold mt-1"></p></div>';
+  b.innerHTML='<div class="'+v.cat+' h-40 relative overflow-hidden flex items-center justify-center text-4xl">▶'+(v.id?'<img alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover" src="https://i.ytimg.com/vi/'+v.id+'/mqdefault.jpg" onerror="this.remove()"><span class="absolute inset-0 flex items-center justify-center text-4xl drop-shadow">▶</span>':'')+'</div><div class="p-4"><p class="font-bold text-sm"></p><p class="text-xs text-brand mt-1"></p></div>';
   b.querySelector('.font-bold').textContent=v.t;
-  b.querySelector('.text-gold').textContent=LAB[v.cat]+' · '+v.y+(v.f?' · Féminin':'');
+  b.querySelector('.text-brand').textContent=LAB[v.cat]+' · '+v.y+(v.f?' · Féminin':'');
   b.onclick=()=>{location.hash='videos';play(v)};
   return b;
 }
@@ -274,7 +296,7 @@ function render(){
   YEARS.forEach(y=>{
     const vs=list.filter(v=>v.y===y);if(!vs.length)return;
     const sec=document.createElement('div');
-    sec.innerHTML='<h2 class="font-street text-2xl text-gold mb-4"></h2><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>';
+    sec.innerHTML='<h2 class="font-street text-2xl text-brand mb-4"></h2><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>';
     sec.querySelector('h2').textContent=(y==='Autres'?'Autres vidéos':'Édition '+y)+' · '+vs.length+(vs.length>1?' vidéos':' vidéo');
     vs.forEach(v=>sec.querySelector('.grid').appendChild(card(v)));
     box.appendChild(sec);
@@ -307,7 +329,7 @@ function route(){
   const h=(location.hash||'#accueil').slice(1);
   const v=['accueil','programme','videos','histoire','contact'].includes(h)?h:'accueil';
   document.querySelectorAll('.view').forEach(s=>s.classList.toggle('show',s.id==='v-'+v));
-  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('text-gold',a.dataset.v===v));
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('text-brand',a.dataset.v===v));
   window.scrollTo(0,0);
 }
 addEventListener('hashchange',route);render();route();
