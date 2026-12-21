@@ -204,6 +204,7 @@ h1.font-street,h2.font-street{text-shadow:.07em .09em 0 #000}
 
       <div class="md:col-span-3 space-y-4">
         <h2 class="font-street text-xl text-brand">Parlez-nous de votre projet</h2>
+        <p class="text-zinc-300 text-sm">Ou écrivez-nous directement : <a class="text-brand font-bold underline" href="mailto:hiphopsource1973@gmail.com">hiphopsource1973@gmail.com</a></p>
         <div class="grid sm:grid-cols-2 gap-4">
           <input id="f1" placeholder="Nom et prénom" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-brand">
           <input id="f2" type="email" placeholder="Email professionnel" class="w-full bg-card rounded-lg px-4 py-3 outline-none focus:ring-2 ring-brand">
@@ -329,8 +330,11 @@ mm.querySelectorAll('a').forEach(a=>a.onclick=()=>mm.classList.add('hidden'));
 document.getElementById('send').onclick=()=>{
   const ok=['f1','f2','f4'].every(i=>document.getElementById(i).value.trim());
   const m=document.getElementById('msg');
-  m.textContent=ok?'Merci ! Votre message a bien été pris en compte.':'Merci de remplir nom, email et message.';
-  m.classList.remove('hidden')};
+  m.textContent=ok?'Votre application mail s’ouvre avec votre demande : il ne reste qu’à l’envoyer. Sinon, écrivez-nous à hiphopsource1973@gmail.com.':'Merci de remplir nom, email et message.';
+  m.classList.remove('hidden');
+  if(ok){const g=i=>document.getElementById(i).value.trim();
+    const body=['Nom : '+g('f1'),'Email : '+g('f2'),'Structure : '+g('f3'),'Ville / pays : '+g('f5'),'Période : '+g('f7'),'Type de projet : '+g('f6'),'','Message :',g('f4')].join('\n');
+    location.href='mailto:hiphopsource1973@gmail.com?subject='+encodeURIComponent('Projet festival – '+(g('f3')||g('f1')))+'&body='+encodeURIComponent(body)}};
 function route(){
   const h=(location.hash||'#accueil').slice(1);
   const v=['accueil','programme','videos','histoire','contact'].includes(h)?h:'accueil';
