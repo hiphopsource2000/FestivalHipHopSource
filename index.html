@@ -332,7 +332,7 @@ function render(){
   });
   sel.onchange=()=>{fa=sel.value;render()};
 })();
-document.getElementById('latest').append(...VIDEOS.slice(0,3).map(card));
+document.getElementById('latest').append(...['K_DCQxAfyCA','RWKW2x2NWEY','q_DV8WEXV5M'].map(id=>VIDEOS.find(v=>v.id===id)).filter(Boolean).map(card));
 document.getElementById('q').oninput=e=>{qq=e.target.value.toLowerCase();render()};
 document.querySelectorAll('.day').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('.day').forEach(x=>x.classList.remove('on'));b.classList.add('on');
